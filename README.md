@@ -1,5 +1,5 @@
 Student Management System
-Project status : Developed & Reviewed [SHA: 0a0c]
+Project status : Developed & Reviewed [SHA: 0a0c] .
 This project manages student records.
 Developed by: Team03
 Feature 1: Search students by ID.
